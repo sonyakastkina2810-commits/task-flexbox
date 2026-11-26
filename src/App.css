@@ -1,10 +1,21 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
 .container {
     display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
     width: 700px;
     height: 300px;
-    justify-content: space-between;
 }
+
 .item {
+    flex: 0 0 100px;
     width: 100px;
     height: 100px;
     background-color: #DAA520;
