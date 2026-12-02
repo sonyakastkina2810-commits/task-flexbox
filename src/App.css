@@ -1,34 +1,27 @@
-/* src/App.css */
+body {
+    margin: 0;
+}
 
-.container {
+.flex-container {
     display: flex;
-    justify-content: space-between; /* одинаковые промежутки по оси X */
-    align-items: flex-start;        /* по умолчанию прижимаем к верху */
-
+    justify-content: space-between;
+    align-items: flex-start;
     width: 700px;
     height: 300px;
 }
 
-.item {
+.flex-container > div {
     width: 100px;
     height: 100px;
-    border-radius: 50%;             /* делает квадрат кругом */
-    background-color: #DAA520;
+    border-radius: 50%;
+    background-color: #daa520;
 }
 
-/* 1 и 5 — верх (flex-start уже задан у контейнера) */
-.item:nth-child(1),
-.item:nth-child(5) {
-    align-self: flex-start;
-}
-
-/* 2 и 4 — центр по оси Y */
-.item:nth-child(2),
-.item:nth-child(4) {
+.flex-container > div:nth-child(2),
+.flex-container > div:nth-child(4) {
     align-self: center;
 }
 
-/* 3 — низ по оси Y */
-.item:nth-child(3) {
+.flex-container > div:nth-child(3) {
     align-self: flex-end;
 }
